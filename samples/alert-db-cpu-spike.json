@@ -1,0 +1,21 @@
+{
+  "alert_id": "PD-2026-05-03-9421",
+  "fired_at": "2026-05-03T13:42:30Z",
+  "severity_hint": "high",
+  "source": "prometheus-alertmanager",
+  "summary": "postgres-primary CPU > 90% sustained for 5m AND error rate > 5%",
+  "labels": {
+    "service": "checkout-api",
+    "system": "postgres-primary",
+    "region": "us-east-1",
+    "env": "production"
+  },
+  "annotations": {
+    "description": "Connection pool appears exhausted; clients seeing statement timeouts.",
+    "runbook_url": "https://internal.example.com/runbooks/postgres-primary"
+  },
+  "recent_deploys": [
+    "2026-05-03T11:08Z schema migration: add column orders.shipping_eta",
+    "2026-05-03T09:30Z deploy: api-gateway v2026.05.03-a"
+  ]
+}
